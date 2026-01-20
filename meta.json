@@ -1,0 +1,11 @@
+{
+  "name": "ARC Aurum Robo Coin",
+  "symbol": "ARC",
+  "decimals": 9,
+  "image": "https://github.com/AlexNik101/robofighters/raw/main/logo.png",
+  "description": "Official utility token of RoboFighters PvP game. Seasonal burn, skill-based battles, deflationary bond mechanics.",
+  "social": [
+    "https://t.me/RoboFighters",
+    "https://metaverse-robofighters.online"
+  ]
+}
